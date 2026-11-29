@@ -767,6 +767,10 @@ footer time {
   padding-right: 3rem;
 }
 
+.my_section.last {
+  padding-bottom: 0rem;
+}
+
 .my_section_title {
   font-weight: 700;
   text-transform: uppercase;
