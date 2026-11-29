@@ -399,6 +399,11 @@ p {
   }
 }
 
+.avoid-page-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
 /************************************************************************/
 
 .content-title {
@@ -488,8 +493,8 @@ img.quote {
 
 .history_container {
   padding-bottom: 1rem;
-  page-break-inside: auto !important;
-  break-inside: auto !important;
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
 }
 
 .history {
@@ -518,6 +523,8 @@ img.quote {
   text-align: right;
   vertical-align: bottom;
   padding: 0px;
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .history-dates p {
@@ -817,7 +824,9 @@ ul.my_bulleted > li:last-child {
 }
 
 .header_middle {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   box-sizing: border-box;
   flex-basis: 25%;
   padding: 0rem;
@@ -825,11 +834,13 @@ ul.my_bulleted > li:last-child {
 }
 
 .header_right {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   box-sizing: border-box;
   flex-basis: 27%;
   padding: 0rem;
-  margin-left: 1.1rem
+  margin-left: 1.1rem;
 }
 
 @media print {
